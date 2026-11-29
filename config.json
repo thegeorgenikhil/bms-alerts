@@ -1,12 +1,99 @@
 [
-  {
-    "name": "Dune",
-    "slug_name": "dune",
-    "code": "ET00122526",
-    "city": "kochi",
-    "dates": ["2026-12-04", "2026-12-05", "2026-12-06"],
-    "language": "english",
-    "found": false,
-    "theatres": {}
-  }
+    {
+        "name": "Dune",
+        "slug_name": "dune",
+        "code": "ET00122526",
+        "city": "kochi",
+        "dates": [
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-06"
+        ],
+        "language": "english",
+        "found": false,
+        "theatres": {}
+    },
+    {
+        "name": "Avengers: Doomsday",
+        "slug_name": "avengers-doomsday",
+        "code": "ET00439706",
+        "city": "kochi",
+        "dates": [
+            "2026-12-17"
+        ],
+        "language": "english",
+        "found": false,
+        "theatres": {
+            "2026-12-17": {
+                "EVM Dolby Cinema: Fort Kochi": [
+                    "ENGLISH DOLBY CINEMA 2D | 12:15 AM 4K ATMOS",
+                    "ENGLISH DOLBY CINEMA 2D | 06:45 AM 4K ATMOS",
+                    "ENGLISH DOLBY CINEMA 2D | 10:00 AM 4K ATMOS",
+                    "ENGLISH DOLBY CINEMA 2D | 01:20 PM 4K ATMOS",
+                    "ENGLISH DOLBY CINEMA 2D | 08:10 PM 4K ATMOS",
+                    "ENGLISH DOLBY CINEMA 2D | 11:30 PM 4K ATMOS"
+                ],
+                "PVR: Lulu Kochi (Audi 4, 9-All New 3D Projection)": [
+                    "ENGLISH MS - INF VSN 4DX 3D | 12:20 AM (ENG) 4DX",
+                    "ENGLISH MS - INF VSN 4DX 3D | 03:45 AM (ENG) 4DX",
+                    "ENGLISH MS - INF VSN 4DX 3D | 07:05 AM (ENG) 4DX",
+                    "ENGLISH MS - INF VSN 4DX 3D | 10:25 AM (ENG) 4DX",
+                    "ENGLISH MS - INF VSN 4DX 3D | 01:45 PM (ENG) 4DX",
+                    "ENGLISH MS - INF VSN 4DX 3D | 05:05 PM (ENG) 4DX",
+                    "ENGLISH MS - INF VSN 4DX 3D | 11:35 PM (ENG) 4DX",
+                    "ENGLISH MS-INFINITY VSN 3D | 12:05 AM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 03:25 AM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 06:50 AM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 10:10 AM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 01:35 PM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 05:00 PM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 08:25 PM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 11:50 PM (ENG)"
+                ],
+                "Cinepolis: Centre Square, Kochi": [
+                    "ENGLISH MS - INFINITY VISION | 12:20 AM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 03:40 AM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 07:20 AM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 10:35 AM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 01:50 PM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 05:05 PM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 08:20 PM (ENG) UPGRADED SOUND",
+                    "ENGLISH MS - INFINITY VISION | 11:35 PM (ENG) UPGRADED SOUND"
+                ],
+                "PVR: Forum Mall, Kochi": [
+                    "ENGLISH MS-INFINITY VSN 3D | 12:05 AM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 12:20 AM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 03:30 AM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 03:45 AM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 06:55 AM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 10:15 AM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 01:40 PM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 05:05 PM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 07:10 PM (ENG)",
+                    "ENGLISH MS-INFINITY VSN 3D | 08:30 PM (ENG) PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 11:55 PM (ENG) PXL"
+                ],
+                "PVR: Mymoon, Kochi": [
+                    "ENGLISH MS-INFINITY VSN 3D | 12:05 AM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 03:30 AM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 07:00 AM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 10:20 AM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 01:40 PM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 05:05 PM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 08:30 PM PXL",
+                    "ENGLISH MS-INFINITY VSN 3D | 11:55 PM PXL"
+                ],
+                "MY Cinemas, KSRT Complex, Angamaly: Kerala": [
+                    "ENGLISH MS-INFINITY VSN 3D | 12:05 AM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 03:30 AM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 07:00 AM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 10:15 AM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 01:30 PM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 04:45 PM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 08:00 PM 4K DOLBY ATMOS",
+                    "ENGLISH MS-INFINITY VSN 3D | 11:15 PM 4K DOLBY ATMOS"
+                ]
+            }
+        }
+    }
 ]
