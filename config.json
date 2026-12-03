@@ -1,30 +1,10 @@
 [
   {
-    "name": "Dune",
-    "slug_name": "dune",
-    "code": "ET00122526",
-    "city": "kochi",
-    "dates": ["2026-12-04", "2026-12-05", "2026-12-06"],
-    "language": "english",
-    "found": false,
-    "theatres": {
-      "2026-12-04": {
-        "PVR: Forum Mall, Kochi": ["ENGLISH 2D | 03:10 PM (ENG)"]
-      },
-      "2026-12-05": {
-        "PVR: Forum Mall, Kochi": ["ENGLISH 2D | 03:10 PM (ENG)"]
-      },
-      "2026-12-06": {
-        "PVR: Forum Mall, Kochi": ["ENGLISH 2D | 03:10 PM (ENG)"]
-      }
-    }
-  },
-  {
     "name": "Dune: Part Two",
     "slug_name": "dune-part-two",
     "code": "ET00331567",
     "city": "kochi",
-    "dates": ["2026-12-04", "2026-12-05", "2026-12-06"],
+    "dates": ["2026-12-06", "2026-12-07", "2026-12-08"],
     "language": "english",
     "found": false,
     "theatres": {}
