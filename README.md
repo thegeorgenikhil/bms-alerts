@@ -103,6 +103,37 @@ https://in.bookmyshow.com/movies/kochi/prathichaya/ET00491497
 
 4. Add the `language` in lowercase, as BookMyShow spells it in the URL (`english`, `hindi`, `malayalam`, ...).
 
+### Finding movies with `pnpm movies`
+
+Instead of copying the slug and code from a URL, list everything BookMyShow has for a city:
+
+```bash
+pnpm --silent movies kochi                 # now showing + releasing in the next 30 days
+pnpm --silent movies kochi --now           # only now showing
+pnpm --silent movies kochi --upcoming      # only upcoming
+pnpm --silent movies kochi --days 90       # upcoming releases in the next 90 days (default 30)
+```
+
+It prints a JSON array on stdout (progress goes to stderr), one entry per movie:
+
+```json
+{
+  "name": "Jumanji: Open World",
+  "slug": "jumanji-open-world",
+  "code": "ET00493813",
+  "status": "upcoming",
+  "release_date": "2026-12-31",
+  "languages": ["english"],
+  "url": "https://in.bookmyshow.com/movies/kochi/jumanji-open-world/ET00493813"
+}
+```
+
+`status` is `now_showing` or `upcoming`. `release_date` is set for upcoming movies and `null` for ones already showing. Only releases in the next `--days` days are listed (titles without an announced date are left out), and the upcoming list is the same for every city. For example, to find a movie by name:
+
+```bash
+pnpm --silent movies kochi | jq '.[] | select(.name | test("dune"; "i"))'
+```
+
 ### Formats (2D, 3D, IMAX, 4DX, ...)
 
 A movie code on its own only lists one format — e.g. the plain URL for an "English - 2D" code shows nothing when only IMAX or Infinity Vision shows are open. When `language` is set, the checker opens

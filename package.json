@@ -8,6 +8,7 @@
     "build": "tsup",
     "start": "node dist/index.js",
     "watch": "node dist/index.js --watch",
+    "movies": "tsx src/movies.ts",
     "browser:install": "npx puppeteer browsers install chrome"
   },
   "dependencies": {
