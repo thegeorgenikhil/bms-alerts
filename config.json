@@ -1,1 +1,14 @@
-[]
+[
+    {
+        "name": "Dune: Part Three",
+        "slug_name": "dune-part-three",
+        "code": "ET00491771",
+        "city": "kochi",
+        "dates": [
+            "2027-01-01"
+        ],
+        "language": "english",
+        "found": false,
+        "theatres": {}
+    }
+]
